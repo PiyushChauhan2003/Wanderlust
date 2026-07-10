@@ -57,31 +57,26 @@ This project is built using Node.js, Express.js, MongoDB, and EJS following the 
 - Cloudinary
 - Multer
 
----
+## 📁 Project Structure
 
-## Project Structure
-
+```text
+Project1/
+│── controllers/         # Business logic
+│── init/                # Database initialization & seed data
+│── models/              # Mongoose models
+│── public/              # Static assets (CSS, JS, Images)
+│── routes/              # Express routes
+│── utils/               # Utility functions & custom error handling
+│── views/               # EJS templates
+│── .gitignore
+│── app.js               # Main server file
+│── cloudConfig.js       # Cloudinary configuration
+│── middleware.js        # Authentication & validation middleware
+│── schema.js            # Joi schemas for validation
+│── package-lock.json
+│── package.json         # Project dependencies
+│── README.md
 ```
-Project1
-│
-├── models
-├── routes
-├── controllers
-├── middleware
-├── public
-│   ├── css
-│   ├── js
-│
-├── views
-│
-├── utils
-│
-├── app.js
-├── package.json
-└── README.md
-```
-
----
 
 
 
