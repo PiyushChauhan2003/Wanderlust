@@ -60,6 +60,8 @@ This project is built using Node.js, Express.js, MongoDB, and EJS following the 
 ---
 
 ## Project Structure
+
+```
 Project1
 │
 ├── models
@@ -77,7 +79,11 @@ Project1
 ├── app.js
 ├── package.json
 └── README.md
+```
+
 ---
+
+
 
 
 ## What I Learned
